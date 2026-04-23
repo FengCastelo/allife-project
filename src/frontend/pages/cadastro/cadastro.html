@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Autenticação - ProjetoNutriPessoal</title>
+        <link rel="stylesheet" href="cadastro.css">
+        <script src="/Allife-project/src/scripts/cadastro.js" defer></script>
+</head>
+<body>
+    <main class="auth-container">
+        
+        <section id="section-cadastro" class="auth-card">
+            <h1 class="auth-title">CADASTRE-SE</h1>
+            <button type="button" class="btn-toggle" onclick="toggleAuth()">Já tem uma conta? Faça Login</button>
+            <form id="form-cadastro" action="pagina_dieta.html" method="POST" class="auth-form">
+                <div class="input-group">
+                    <label for="nome">Nome</label>
+                    <input type="text" name="nome" id="nome" placeholder="Digite seu nome" required class="input-field">
+                </div>
+                <div class="input-group">
+                    <label for="sobrenome">Sobrenome</label>
+                    <input type="text" name="sobrenome" id="sobrenome" placeholder="Digite seu sobrenome" required class="input-field">
+                </div>
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="email@exemplo.com" required class="input-field">
+                </div>
+                <div class="input-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" name="telefone" id="telefone" placeholder="85998765432" required class="input-field">
+                </div>
+                <div class="input-group">
+                    <label for="senha">Senha</label>
+                    <input type="password" name="senha" id="senha" minlength="8" required class="input-field">
+                </div>
+                <div class="input-group">
+                    <label for="senha1">Confirmar Senha</label>
+                    <input type="password" name="senha1" id="senha1" required class="input-field">
+                </div>
+                
+                <button type="submit" class="btn-primary">CADASTRAR</button>
+            </form>
+        </section>
+
+        <section id="section-login" class="auth-card hidden">
+            <h1 class="auth-title">LOGIN</h1>
+            <button type="button" class="btn-toggle" onclick="toggleAuth()">Criar nova conta</button>
+            <form id="form-login" action="pagina_dieta.html" method="POST" class="auth-form">
+                <div class="input-group">
+                    <label for="emaillogin">Email</label>
+                    <input type="email" name="emaillogin" id="emaillogin" required class="input-field">
+                </div>
+                <div class="input-group">
+                    <label for="senhalogin">Senha</label>
+                    <input type="password" name="senhalogin" id="senhalogin" required class="input-field">
+                </div>
+                
+                <button type="submit" class="btn-primary">ENTRAR</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
